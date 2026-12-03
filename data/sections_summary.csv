@@ -1,0 +1,44 @@
+model,section,height_px,characters,table_rows
+Z8,Image sensor,235,190,3
+Z8,Storage,1009,1984,5
+Z8,Viewfinder,263,311,3
+Z8,Monitor,155,225,1
+Z8,Release,428,478,2
+Z8,Exposure,709,1008,7
+Z8,Autofocus,398,520,4
+Z8,Flash,290,557,3
+Z8,Video,1265,2149,10
+Z8,Wi-Fi/Bluetooth,182,51,2
+Z5IIC,Image sensor,235,167,3
+Z5IIC,Storage,1079,1834,4
+Z5IIC,Monitor,343,217,5
+Z5IIC,Release,728,952,3
+Z5IIC,Exposure,906,1492,9
+Z5IIC,Autofocus,790,1105,6
+Z5IIC,Flash,317,489,3
+Z5IIC,Video,1427,2196,11
+Z5IIC,Wi-Fi/Bluetooth,182,51,2
+Z70,Image sensor,343,188,5
+Z70,Storage,1797,2299,6
+Z70,Viewfinder,451,454,7
+Z70,Release,684,900,3
+Z70,Exposure,911,1386,10
+Z70,Focus,750,1086,6
+Z70,Flash,587,856,6
+Z70,Video,1576,2529,12
+Z70,Monitor,263,265,3
+Z70,Playback,209,442,1
+Z70,Wi-Fi/Bluetooth,1093,1277,2
+Z9,Wi-Fi/Bluetooth,182,51,2
+Z7II,Wi-Fi/Bluetooth,182,51,2
+Z7,Wi-Fi/Bluetooth,467,721,3
+Z6III,Wi-Fi/Bluetooth,182,51,2
+Z6II,Wi-Fi/Bluetooth,182,51,2
+Z6,Wi-Fi/Bluetooth,467,723,3
+Z5II,Wi-Fi/Bluetooth,182,51,2
+Z5,Wi-Fi/Bluetooth,182,51,2
+Zf,Wi-Fi/Bluetooth,182,51,2
+Z50II,Wi-Fi/Bluetooth,182,51,2
+Z50,Wi-Fi/Bluetooth,467,680,3
+Z30,Wi-Fi/Bluetooth,182,51,2
+Zfc,Wi-Fi/Bluetooth,182,51,2
